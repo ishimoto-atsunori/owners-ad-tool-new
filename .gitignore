@@ -1,0 +1,5 @@
+*.bak*
+*_bk*.html
+*.txt
+*.gs
+.DS_Store
